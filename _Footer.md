@@ -1,1 +1,1 @@
-developed by devseed
+remake of crystal tile2, aimed for open source, multi platform and flexible for plugins. 
