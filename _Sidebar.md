@@ -1,2 +1,0 @@
-Devlop Guides
-Tile DB
