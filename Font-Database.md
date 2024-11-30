@@ -3,7 +3,7 @@ fontdb, the database for tile font format
 # PSP
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
-| らき☆すた〜陵桜学園 桜藤祭 | ULJM05752 | [it.bin](https://github.com/YuriSizuku/TileViewer/blob/master/asset/sample/it.bin) | - |  --width 20 --height 18 --bpp 2 --nbytes 92 | decode lzss at first | [it.bin.png](https://github.com/YuriSizuku/TileViewer/raw/master/asset/picture/tile_test1.png) |
+| らき☆すた〜陵桜学園 桜藤祭 | ULJM05752 | [it.bin](https://github.com/YuriSizuku/TileViewer/blob/master/asset/sample/it.bin) | - |  --width 20 --height 18 --bpp 2 --nbytes 92 | - | [it.bin.png](https://github.com/YuriSizuku/TileViewer/raw/master/asset/picture/tile_test1.png) |
 
 # PSV
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
@@ -13,6 +13,6 @@ fontdb, the database for tile font format
 # SEGA SATURN
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
-|機動戦艦ナデシコ|GS9142| END26.FNT| -| --width 26 --height 26 --bpp 3 --nbytes 255 --start 32 --pluginparam "{'endian': 1}" | - | [END26.FNT.png](https://github.com/user-attachments/assets/ada58e1a-6bb9-4ddb-afbb-58ae3da6c6a5)|
-|機動戦艦ナデシコ|GS9142| ZI24.FNT| -| --width 24 --height 24 --bpp 2 --pluginparam "{'endian': 1}" | - | [ZI24.FNT.png](https://github.com/user-attachments/assets/624c27aa-d26a-4653-bceb-ab1ee2a8c9f1)|
+|機動戦艦ナデシコ The blank of 3 years| GS9142 | END26.FNT | -| --width 26 --height 26 --bpp 3 --nbytes 255 --start 32 --pluginparam "{'endian': 1}" | - | [END26.FNT.png](https://github.com/user-attachments/assets/ada58e1a-6bb9-4ddb-afbb-58ae3da6c6a5)|
+|機動戦艦ナデシコ The blank of 3 years| GS9142 | ZI24.FNT | -| --width 24 --height 24 --bpp 2 --pluginparam "{'endian': 1}" | - | [ZI24.FNT.png](https://github.com/user-attachments/assets/624c27aa-d26a-4653-bceb-ab1ee2a8c9f1)|
 
