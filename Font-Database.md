@@ -3,7 +3,7 @@ fontdb, the database for tile font format
 # PC
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
-| 祝姫 | vndb-v17863 | [font48.xtx](https://github.com/user-attachments/assets/7ae71bd7-3581-4bb1-a295-5c8e6a2cec0e) | [iwaihime_xtx.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/iwaihime_xtx.lua)| - | swizzle in each block | [font48 xtx](https://github.com/user-attachments/assets/9241a178-2453-4bb1-afc5-b4910434ddb0)|
+| 祝姫 | vndb-v17863 | [font48.xtx](https://github.com/user-attachments/assets/7ae71bd7-3581-4bb1-a295-5c8e6a2cec0e) | [iwaihime_xtx.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/iwaihime_xtx.lua)| - | swizzle in each block | [font48.xtx.png](https://github.com/user-attachments/assets/9241a178-2453-4bb1-afc5-b4910434ddb0)|
 
 # PSP
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
