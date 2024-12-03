@@ -2,9 +2,14 @@ We support both native shared library and lua script for decoding plugins.
 Moreover, you can also make a `dll` or `so` by c# or go. 
 
 ## c
+The plugin definations is in [plugin.h](https://github.com/YuriSizuku/TileViewer/blob/master/src/plugin.h). The workflow is as `open -> (sendui) -> ||(recvui) -> (pre) -> decode -> (post) :|| -> close`. 
 
 ## c#
 
 ## go
 
 ## lua
+The workflow is as `[decode_sendui] -> [decode_recvui] -> [decode_pre] -> decode_pixel -> [decode_post]`. You can use capi to get some necessory informations, and implement callbacks for your own decoder. 
+
+See [util_declear.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/lualib/util_declear.lua) in details. 
+
