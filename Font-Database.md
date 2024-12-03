@@ -10,7 +10,8 @@ fontdb, the database for tile font format
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
 | らき☆すた〜陵桜学園 桜藤祭 | ULJM05752 | [it.bin](https://github.com/YuriSizuku/TileViewer/blob/master/asset/sample/it.bin) | - |  --width 20 --height 18 --bpp 2 --nbytes 92 | - | [it.bin.png](https://github.com/YuriSizuku/TileViewer/raw/master/asset/picture/tile_test1.png) |
 | 薔薇ノ木ニ薔薇ノ花咲ク | ULJM05802 | [MINTYOU16.FNT](https://github.com/user-attachments/assets/9aae85bb-98d7-4c8a-9d08-ee9d442dda11) | [baranoki_fnt_psp.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/baranoki_fnt_psp.lua) | - | non monospace | [MINTYOU16.FNT.png](https://github.com/user-attachments/assets/063089b0-e375-4478-a8de-70e698e7e64f)
-| 金色のコルダ | ULJM05054 |[Out16.bin](https://github.com/user-attachments/assets/416f6e32-9211-4dc0-ac30-9b14fb907948) | - | --width 16 --height 16 --bpp 4 | - | [Out16.bin.png](https://github.com/user-attachments/assets/2064393d-680e-476b-a03f-f65bb833af74) |
+| 金色のコルダ | ULJM05054 | [Out16.bin](https://github.com/user-attachments/assets/416f6e32-9211-4dc0-ac30-9b14fb907948) | - | --width 16 --height 16 --bpp 4 | - | [Out16.bin.png](https://github.com/user-attachments/assets/2064393d-680e-476b-a03f-f65bb833af74) |
+| JewelicNightmare | ULJM06326 | [380](https://github.com/user-attachments/assets/09fb9c80-58df-48da-a4fc-2b918d67c1da) | - | --width 18 --height 18 --bpp 4 --start 66263 --pluginparam "{'endian': 1}" | - | [380.png](https://github.com/user-attachments/assets/92c55420-01a4-4236-8d95-589c810b8524) |
 
 # PSV
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
