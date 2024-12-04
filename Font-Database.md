@@ -20,7 +20,9 @@ fontdb, the database for tile font format
 
 # SWITCH
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
-|  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
+|  ----      | ----    | ---- | ----   | ---  | ---  | ---     |
+| アサツグトリ | 010060301588A000 | [font_type1.nltx.dec.7z](https://github.com/user-attachments/assets/f0af7d6d-a805-412a-b0a0-bce970e61e45) | [yomawari3_nltx_switch.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/yomawari3_nltx_switch.lua) | --width 4096 --height 4096 --pluginparam "{'block_height': 16}" | tegra swizzle format, need to decompress ykcmp in advance |  [font_type1.nltx.dec.png](https://github.com/user-attachments/assets/18f1561d-9baf-42ef-b36a-609a2c9a1ebe) | 
+
 
 # SEGA SATURN
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
