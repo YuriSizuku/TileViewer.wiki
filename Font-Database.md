@@ -23,7 +23,7 @@ fontdb, the database for tile font format
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---  | ---  | ---     |
 | アサツグトリ | 010060301588A000 | [font_type1.nltx.dec.7z](https://github.com/user-attachments/assets/f0af7d6d-a805-412a-b0a0-bce970e61e45) | [yomawari3_nltx_switch.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/yomawari3_nltx_switch.lua) | --width 4096 --height 4096 --pluginparam "{'block_height': 16}" | tegra swizzle format, need to decompress ykcmp in advance |  [font_type1.nltx.dec.png](https://github.com/user-attachments/assets/18f1561d-9baf-42ef-b36a-609a2c9a1ebe) | 
-
+| 9nine | 01005CE015CA2000 | [font_00.fnt.7z](https://github.com/user-attachments/assets/fb0203b7-1f8f-46ee-9873-2405b415d889) | [9nine_fnt_switch.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/9nine_fnt_switch.lua) | - | lz77 on each glphy | [font_00.fnt.png](https://github.com/user-attachments/assets/3a3287a2-e7d6-4d90-bb6a-d651ef36a473) |
 
 # SEGA SATURN
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
