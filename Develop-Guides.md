@@ -11,5 +11,6 @@ The plugin definations is in [plugin.h](https://github.com/YuriSizuku/TileViewer
 ## lua
 The workflow is as `[decode_sendui] -> [decode_recvui] -> [decode_pre] -> decode_pixel -> [decode_post]`. You can use capi to get some necessory informations, and implement callbacks for your own decoder. 
 
-See [util_declear.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/lualib/util_declear.lua) in details. 
+* [tileviewer_basic.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/lualib/tileviewer_basic.lua), basic lua c api declear 
+* [tileviewer_ui.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/lualib/tileviewer_basic.lua), invoke wxwidget c api declear
 
