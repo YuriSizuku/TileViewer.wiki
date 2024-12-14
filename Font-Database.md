@@ -18,6 +18,7 @@ fontdb, the database for tile font format
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
 | Air | PCSG00940 | [mdnp32.fnt](https://github.com/user-attachments/assets/e3f0b6f1-2e83-4988-8d07-2f6d12630ea4) | - |  --width 32 --height 32 --bpp 4 --start 14256 --pluginparam "{'endian': 1}" | - | [mdnp32 fnt.png](https://github.com/user-attachments/assets/1a304d55-1b69-4c80-b36d-37c8d1165a69) |
+| Cross Channel | PCSG00365 | [font32 vtx](https://github.com/user-attachments/assets/63b7721b-c9b1-4148-a8dd-ca3bb1f63b54) | - | --width 32 --height 32 --bpp 4 --start 128 | - | [font32.vtx.png](https://github.com/user-attachments/assets/b361bd13-01a1-4d9a-9bae-43b49b103ac1) |
 
 # SWITCH
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
