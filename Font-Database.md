@@ -4,6 +4,7 @@ fontdb, the database for tile font format
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
 | 祝姫 | vndb-v17863 | [font48.xtx](https://github.com/user-attachments/assets/7ae71bd7-3581-4bb1-a295-5c8e6a2cec0e) | [iwaihime_xtx.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/iwaihime_xtx.lua)| - | swizzle in each block | [font48.xtx.png](https://github.com/user-attachments/assets/9241a178-2453-4bb1-afc5-b4910434ddb0)|
+| 百花百狼 戦国忍法帖 | vndb-v17287| [font0.img](https://github.com/user-attachments/assets/ed4b9755-e224-43e6-86a0-953b8ed6f7d0) | - | --width 34 --height 34 --bpp 4 | - | [font0.img.png](https://github.com/user-attachments/assets/09a4b1df-86ff-4df9-9f87-693c121515f6)|
 
 # PSP
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
