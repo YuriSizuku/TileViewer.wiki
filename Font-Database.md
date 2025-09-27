@@ -14,6 +14,7 @@ fontdb, the database for tile font format
 | 金色のコルダ | ULJM05054 | [Out16.bin](https://github.com/user-attachments/assets/416f6e32-9211-4dc0-ac30-9b14fb907948) | - | --width 16 --height 16 --bpp 4 | - | [Out16.bin.png](https://github.com/user-attachments/assets/2064393d-680e-476b-a03f-f65bb833af74) |
 | JewelicNightmare | ULJM06326 | [380](https://github.com/user-attachments/assets/09fb9c80-58df-48da-a4fc-2b918d67c1da) | - | --width 18 --height 18 --bpp 4 --start 66263 --pluginparam "{'endian': 1}" | - | [380.png](https://github.com/user-attachments/assets/92c55420-01a4-4236-8d95-589c810b8524) |
 | 神々の悪戯 | NPJH50809 | [FontA000.txp](https://github.com/user-attachments/assets/9064df52-11c2-4bd5-8393-53e889c1d795) | - | --width 32 --height 8 --bpp 4 --nrow 9 --start 80 | as a puzzle, nrow and tilew, tileh are important | [FontA000.txp.png](https://github.com/user-attachments/assets/9a873238-1b89-4c40-9343-f777a8e777d2) |
+| 龍刻 RYU-KOKU | ULJM05958 | RyuKoku-font.bin | [TileViewer.Plugin.Dotnet.RyoKoku](https://github.com/UtawareruDD/TileViewer.Plugin.Dotnet.RyoKoku) | - | 2bpp font with 4 pages | [RYU-KOKU](https://github.com/user-attachments/assets/d9ed957f-6597-4912-8f9c-2270be01b30a) |
 
 # PSV
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
@@ -22,6 +23,11 @@ fontdb, the database for tile font format
 | Cross Channel | PCSG00365 | [font32 vtx](https://github.com/user-attachments/assets/63b7721b-c9b1-4148-a8dd-ca3bb1f63b54) | - | --width 32 --height 32 --bpp 4 --start 128 | - | [font32.vtx.png](https://github.com/user-attachments/assets/b361bd13-01a1-4d9a-9bae-43b49b103ac1) |
 | この素晴らしい世界に祝福を | PCSG01265 | [font_a_42.gof](https://github.com/user-attachments/assets/207393db-9595-4eb7-8020-ca996ae2ae26) | [konosuba_gof_psv.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/konosuba_gof_psv.lua) | - | non monospace | [font_a_42.gof.png](https://github.com/user-attachments/assets/05ab1c67-5236-459e-85f2-53ef4ea83315)|
 | はつゆきさくら | PCSG00997 | [font_00.fnt](https://github.com/user-attachments/assets/f48db867-658e-4e83-90d9-a05b96f0df46) | [hatsuyuki_fnt_psv.lua](https://github.com/YuriSizuku/TileViewer/blob/master/asset/plugin/hatsuyuki_fnt_psv.lua) | - | lz77 on each glphy, FNT4 old version | [font_00.fnt.png](https://github.com/user-attachments/assets/b7581287-3689-4505-831f-c7686b762e74)|.
+
+# PS2
+|  Game Name | Game ID | File | Plugin | Format | Note | Preview |
+|  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
+| 龍刻 RYU-KOKU | SLPM66535 | RyuKoku-font.bin | [TileViewer.Plugin.Dotnet.RyoKoku](https://github.com/UtawareruDD/TileViewer.Plugin.Dotnet.RyoKoku) | - | 2bpp font with 4 pages | [RYU-KOKU](https://github.com/user-attachments/assets/d9ed957f-6597-4912-8f9c-2270be01b30a) |
 
 # SWITCH
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
