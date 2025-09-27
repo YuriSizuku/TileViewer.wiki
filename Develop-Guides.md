@@ -6,6 +6,8 @@ The plugin definations is in [plugin.h](https://github.com/YuriSizuku/TileViewer
 
 ## c#
 
+Use .NET 9 AOT-ready managed plugin skeleton, it replaces the native tile_decoder_t callbacks with safe managed abstractions while keeping method parity so it can be used as a starting point for C# implementations.
+
 See [TileViewer.Plugin.Dotnet](https://github.com/UtawareruDD/TileViewer.Plugin.Dotnet) in detail. 
 
 ## go
