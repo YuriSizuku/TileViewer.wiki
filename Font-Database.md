@@ -27,7 +27,6 @@ fontdb, the database for tile font format
 # PS2
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
 |  ----      | ----    | ---- | ----   | ---    | ---  | ---     |
-| 龍刻 RYU-KOKU | SLPM66535 | RyuKoku-font.bin | [TileViewer.Plugin.Dotnet.RyoKoku](https://github.com/UtawareruDD/TileViewer.Plugin.Dotnet.RyoKoku) | - | 2bpp font with 4 pages | [RYU-KOKU](https://github.com/user-attachments/assets/d9ed957f-6597-4912-8f9c-2270be01b30a) |
 
 # SWITCH
 |  Game Name | Game ID | File | Plugin | Format | Note | Preview |
