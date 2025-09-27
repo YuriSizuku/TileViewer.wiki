@@ -6,6 +6,8 @@ The plugin definations is in [plugin.h](https://github.com/YuriSizuku/TileViewer
 
 ## c#
 
+See [TileViewer.Plugin.Dotnet](https://github.com/UtawareruDD/TileViewer.Plugin.Dotnet) in detail. 
+
 ## go
 
 ## lua
